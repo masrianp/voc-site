@@ -1,0 +1,10 @@
+{
+  "name": "voc-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "translate": "node --env-file=.env scripts/translate.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=20.6" }
+}
